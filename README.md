@@ -1,23 +1,20 @@
 # links
 
-Link packs by [@yogeshwarcodes](https://x.com/yogeshwarcodes), wrapped in a chain. One follow drops it.
+The page behind my X posts, [@yogeshwarcodes](https://x.com/yogeshwarcodes). Like the post, follow, come back, and the chain drops. Behind it: who I am, what AI builds usually get wrong, and a prompt that loads [my skills](https://github.com/Yogeshwar-CM/skills) into your agent.
 
 **Live:** https://yogeshwar-cm.github.io/links/
 
-## Add a pack
+## Change it
 
-Open `packs.js`, copy the block at the bottom, give it a name and fill in your links. Push, wait about a minute, then share:
-
-`https://yogeshwar-cm.github.io/links/?pack=your-pack-name`
-
-- `postUrl`: the X post the pack belongs to. The share button then turns into a repost button.
-- `askForPost: true`: visitors paste the link to that post before they follow.
-- `locked: false`: no chain, the links are open for everyone.
+- `packs.js`: the list on the locked card, the prompt people copy, the GitHub link and the X post (`postUrl`). While `postUrl` is empty, the button opens my profile.
+- `index.html`: the words on the page. `home.js`: the scroll scenes.
+- Add a second pack in `packs.js` and share it with `?pack=its-name`.
+- Open `?again` to put the chain back on and test it.
 
 ## Good to know
 
-- The page can't see who follows on X, so it trusts people. The links are readable in `packs.js`, so don't put anything secret there.
-- No accounts, no cookies, no server. It remembers in the visitor's own browser that they opened a pack. Visits and button taps are counted anonymously with [GoatCounter](https://www.goatcounter.com) (`stats.js`).
+- The page can't see likes or follows on X, so it trusts people. Everything here is readable in the source, so don't put anything secret in it.
+- No accounts, no cookies, no server. It remembers in the visitor's own browser that they opened it. Visits and button taps are counted anonymously with [GoatCounter](https://www.goatcounter.com) (`stats.js`).
 - The chain is real 3D with simple rope physics (`src/chain.js`, built on [three.js](https://threejs.org), MIT). After a change, rebuild it with:
 
 ```
