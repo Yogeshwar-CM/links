@@ -71,7 +71,7 @@ export function create(canvas, { handle, rect, still = false, dpr = Math.min(dev
   renderer.shadowMap.type = PCFShadowMap;
 
   const scene = new Scene();
-  scene.environment = studio(renderer, 0xff5a1f);
+  scene.environment = studio(renderer, 0xe9e6e3);
   const cam = new OrthographicCamera(0, 1, 0, -1, 1, 1200);
   cam.position.z = 600;
   const sun = new DirectionalLight(0xffffff, 2.2);

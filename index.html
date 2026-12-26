@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>My AI build kit, by @yogeshwarcodes</title>
-  <meta name="description" content="Eight skills that stop your AI builds looking like everyone else's. Like the post, follow, and the chain drops.">
-  <meta name="theme-color" content="#ff5a1f">
+  <meta name="description" content="Eight skills that stop your AI builds looking like everyone else's. Free, for any coding agent.">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://yogeshwar-cm.github.io/links/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yogeshwar-cm.github.io/links/">
   <meta property="og:site_name" content="@yogeshwarcodes">
   <meta property="og:title" content="My AI build kit">
-  <meta property="og:description" content="Eight skills that stop your AI builds looking like everyone else's. Like the post, follow, and the chain drops.">
+  <meta property="og:description" content="Eight skills that stop your AI builds looking like everyone else's. Free, for any coding agent.">
   <meta property="og:image" content="https://yogeshwar-cm.github.io/links/assets/share.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -20,64 +20,63 @@
   <meta name="twitter:site" content="@yogeshwarcodes">
   <meta name="twitter:creator" content="@yogeshwarcodes">
   <meta name="twitter:title" content="My AI build kit">
-  <meta name="twitter:description" content="Eight skills that stop your AI builds looking like everyone else's. Like the post, follow, and the chain drops.">
+  <meta name="twitter:description" content="Eight skills that stop your AI builds looking like everyone else's. Free, for any coding agent.">
   <meta name="twitter:image" content="https://yogeshwar-cm.github.io/links/assets/share.jpg?v=2">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/sofia-extra-condensed.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="preload" href="fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
-  <div class="flood" id="flood" aria-hidden="true"></div>
-
   <main class="stage" id="gate">
     <section class="say">
       <a class="who" id="who" target="_blank" rel="noopener">@yogeshwarcodes</a>
-      <h1 id="headline"><span>Like it.</span> <span>Follow me.</span></h1>
-      <p class="lead">Like the post and follow me on X. Come back to this tab and the chain drops.</p>
+      <h1 id="headline">Like and follow to open my AI build kit</h1>
+      <p class="lead">Like the post and follow me on X, then come back to this tab. It opens by itself.</p>
       <div class="acts">
-        <a class="btn big" id="follow" target="_blank" rel="noopener">Like the post and follow</a>
+        <a class="btn" id="follow" target="_blank" rel="noopener">Like the post and follow</a>
         <button class="btn line" id="already" type="button">Already did</button>
       </div>
-      <p class="fine">This page can’t check, so it trusts you.</p>
       <noscript><p class="lead">This page needs JavaScript to open.</p></noscript>
     </section>
     <section class="card" id="card" aria-labelledby="card-title">
-      <header><i class="eyelet" aria-hidden="true"></i><h2 id="card-title"></h2><b id="state">Locked</b></header>
+      <header><h2 id="card-title"></h2><b id="state">Locked</b></header>
       <ul id="list"></ul>
     </section>
     <canvas id="chain" aria-hidden="true"></canvas>
   </main>
 
   <div id="home" hidden>
-    <nav class="bar" aria-label="Main">
-      <a class="chip" href="#top">@yogeshwarcodes</a>
-      <button class="btn get" type="button" data-get="top bar">Get the resource</button>
-    </nav>
+    <nav class="bar" aria-label="Main"><div class="wrap">
+      <a href="#top">Yogeshwar CM</a>
+      <button class="btn" type="button" data-get="top bar">Get the resource</button>
+    </div></nav>
 
-    <main>
-      <section class="hero" id="top">
-        <h1 id="hello" tabindex="-1"><span>I build with AI</span> <span>until it stops</span> <span>looking like AI.</span></h1>
-        <div class="about">
-          <img src="img/me.jpg" width="460" height="460" alt="Yogeshwar in sunglasses, looking away from the camera">
-          <p>I’m Yogeshwar, an AI engineer in Chennai. At Pickyourtrail I build agents that run in production. Outside work I ship games and open source tools with AI, and I keep whatever worked.</p>
+    <main class="wrap">
+      <section class="intro" id="top">
+        <img src="img/me.jpg" width="460" height="460" alt="Yogeshwar in sunglasses, looking away from the camera">
+        <div>
+          <h1 id="hello" tabindex="-1">I’m Yogeshwar, an AI engineer in Chennai.</h1>
+          <p>At Pickyourtrail I build AI agents that run in production. After work I make games and open source tools with AI, and I share what works.</p>
         </div>
       </section>
 
       <section class="work" aria-labelledby="work-h">
         <h2 id="work-h">Some samples of what I’ve shipped</h2>
-        <a class="piece wide" href="https://yogeshwar-cm.github.io/moonfang-dojo/" target="_blank" rel="noopener">
-          <img src="img/moonfang.jpg" width="2000" height="1125" alt="A red panda with a staff hits an armoured rhino on a rainy rooftop at night">
-          <div><h3>Moonfang Dojo</h3><p>A 3D fighting game. Opens in your browser, no install.</p></div>
-        </a>
-        <a class="piece" href="https://yogeshwar-cm.github.io/kickstand/" target="_blank" rel="noopener">
-          <img src="img/kickstand.jpg" width="1600" height="900" loading="lazy" alt="A biker in a leaf print shirt leads a pack down a wet market street">
-          <div><h3>Kickstand</h3><p>Race a monsoon coast and knock your rivals off their bikes.</p></div>
-        </a>
-        <a class="piece" href="https://yogeshwar-cm.github.io/crewbase/" target="_blank" rel="noopener">
-          <img src="img/crewbase.jpg" width="1200" height="630" loading="lazy" alt="Three cartoon crew members at a desk under the words You already pay for the crew">
-          <div><h3>Crewbase</h3><p>Gets the AI agents you already pay for working as one crew.</p></div>
-        </a>
-        <ul class="tools">
+        <div class="pieces">
+          <a href="https://yogeshwar-cm.github.io/moonfang-dojo/" target="_blank" rel="noopener">
+            <img src="img/moonfang.jpg" width="2000" height="1125" alt="A red panda with a staff hits an armoured rhino on a rainy rooftop at night">
+            <h3>Moonfang Dojo</h3><p>A 3D fighting game in the browser.</p>
+          </a>
+          <a href="https://yogeshwar-cm.github.io/kickstand/" target="_blank" rel="noopener">
+            <img src="img/kickstand.jpg" width="1600" height="900" alt="A biker in a leaf print shirt leads a pack down a wet market street">
+            <h3>Kickstand</h3><p>A bike race along a monsoon coast, with punching.</p>
+          </a>
+          <a href="https://yogeshwar-cm.github.io/crewbase/" target="_blank" rel="noopener">
+            <img src="img/crewbase.jpg" width="1200" height="630" loading="lazy" alt="Three cartoon crew members at a desk under the words You already pay for the crew">
+            <h3>Crewbase</h3><p>Runs the AI agents you already pay for as one crew.</p>
+          </a>
+        </div>
+        <ul class="rows">
           <li><a href="https://github.com/Yogeshwar-CM/keygate" target="_blank" rel="noopener">keygate</a><p>One AI key for the whole team, with a budget for each person.</p></li>
           <li><a href="https://github.com/Yogeshwar-CM/BreakMyBot" target="_blank" rel="noopener">BreakMyBot</a><p>An agent that attacks your AI before your users do.</p></li>
           <li><a href="https://github.com/Yogeshwar-CM/attest" target="_blank" rel="noopener">attest</a><p>Tells you when an AI reading your documents is only guessing.</p></li>
@@ -85,135 +84,31 @@
         </ul>
       </section>
 
-      <div class="dark">
-        <section class="ask">
-          <h2>Sound familiar?</h2>
-          <p>Four problems I kept running into, and what I use now. Everything in the white boxes works today, so take what you need.</p>
-        </section>
+      <section aria-labelledby="prob-h">
+        <h2 id="prob-h">Where AI builds usually go wrong</h2>
+        <ul class="rows">
+          <li><h3>Everything looks the same</h3><p>Ask for “something modern” and you get what everyone else got. I ask for four different directions first, and pick one before anything is built.</p></li>
+          <li><h3>It says done when it isn’t</h3><p>A clean build proves very little. My agent has to open the app and use it before it tells me it works.</p></li>
+          <li><h3>It forgets what you agreed on</h3><p>My rules live in a file it reads at the start of every chat, so I only say them once.</p></li>
+          <li><h3>It works, but it feels off</h3><p>In games that is mostly timing, so I give it exact numbers for movement and hits.</p></li>
+        </ul>
+      </section>
 
-        <section class="prob">
-          <div class="txt">
-            <h3>Everything it makes looks the same.</h3>
-            <p>Vague words get you the average of everything. Open one you’ve typed before and copy what I say instead.</p>
-            <p class="fix"><b>The sameness check</b> goes further. Your agent lists its own generic choices, then replaces the worst three.</p>
-          </div>
-          <div class="tool swaps">
-            <h4>You usually say</h4>
-            <details name="swap" open>
-              <summary>“Make it look better”</summary>
-              <div class="say-it"><p>Name the 3 cheapest looking things on this screen, say why each one looks cheap, and replace them.</p><button class="btn mini-copy" type="button" data-copy="swap">Copy</button></div>
-            </details>
-            <details name="swap">
-              <summary>“Make it unique”</summary>
-              <div class="say-it"><p>Show me 4 looks that could not belong to the same project. They must differ in colour, type, layout and material. Recommend one, then wait for me.</p><button class="btn mini-copy" type="button" data-copy="swap">Copy</button></div>
-            </details>
-            <details name="swap">
-              <summary>“Top tier graphics”</summary>
-              <div class="say-it"><p>Use one light direction and four tones. Leave no large flat surface without detail. Show me one finished screen before you make the rest.</p><button class="btn mini-copy" type="button" data-copy="swap">Copy</button></div>
-            </details>
-            <details name="swap">
-              <summary>“More realistic”</summary>
-              <div class="say-it"><p>Make movement heavier, use real materials, and cut the glow. Compare it with a photo and list what still looks fake.</p><button class="btn mini-copy" type="button" data-copy="swap">Copy</button></div>
-            </details>
-            <details name="swap">
-              <summary>“No bugs please”</summary>
-              <div class="say-it"><p>List the 6 most likely ways this breaks for a real person. Test each one in the running app and show me the result.</p><button class="btn mini-copy" type="button" data-copy="swap">Copy</button></div>
-            </details>
-          </div>
-        </section>
-
-        <section class="prob">
-          <div class="txt">
-            <h3>It says done.<br>It isn’t.</h3>
-            <p>It never opened the thing. Add this to the end of your next request.</p>
-            <p class="fix"><b>Bots that find the bugs</b> goes further. Bots play your game hundreds of times before a person does.</p>
-          </div>
-          <div class="tool">
-            <h4>Before you say it’s done</h4>
-            <ul class="lines" id="proof-list">
-              <li>Open the running thing and go through every screen once, like a new user.</li>
-              <li>Click everything twice, refresh halfway through, and try it at phone size.</li>
-              <li>Send me a screenshot of each screen.</li>
-              <li>Tell me what works, what you skipped and what you could not test.</li>
-              <li>If you did not open it, do not call it done.</li>
-            </ul>
-            <button class="btn take" type="button" data-copy="done">Copy this check</button>
-            <div class="report">
-              <h5>What the bots found in Moonfang Dojo</h5>
-              <dl>
-                <div><dt>Matches played</dt><dd>896</dd></div>
-                <div><dt>Hits landed</dt><dd>52,972</dd></div>
-                <div><dt>Crashes or stuck fighters</dt><dd>0</dd></div>
-                <div><dt>Matches the boss won</dt><dd>72%</dd></div>
-              </dl>
-              <p>No crashes, but the boss is too strong. I know that from the numbers, not from a complaint.</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="prob">
-          <div class="txt">
-            <h3>It forgets what you agreed on.</h3>
-            <p>Put your rules in a file it reads at the start of every chat. These are mine. Untick what you don’t need and add your own.</p>
-            <p class="fix"><b>The game playbook</b> starts with this file, then takes you through nine more steps.</p>
-          </div>
-          <div class="tool">
-            <h4>House rules</h4>
-            <ul class="rules" id="rules">
-              <li><label><input type="checkbox" checked value="You are the expert. Make the technical choices yourself and tell me what you chose. Ask only about taste, money or something you cannot undo."><span>Make the technical choices, ask me about taste</span></label></li>
-              <li><label><input type="checkbox" checked value="Think before you build. If the direction is weak, say so before you spend hours on it."><span>Tell me early if the idea is weak</span></label></li>
-              <li><label><input type="checkbox" checked value="Nothing low effort: no grey boxes, no default shapes, no stock looking menus in anything you call done."><span>No placeholders in finished work</span></label></li>
-              <li><label><input type="checkbox" checked value="It has to stay smooth on an average laptop and a phone. Measure it."><span>Keep it smooth on a laptop and a phone</span></label></li>
-              <li><label><input type="checkbox" checked value="Everything is original. Take the feeling of something I mention, never its characters, layout or palette."><span>Keep everything original</span></label></li>
-              <li><label><input type="checkbox" checked value="Look at the running thing before you say it works. A clean build is not proof."><span>Look at it running before saying it works</span></label></li>
-              <li><label><input type="checkbox" checked value="Report honestly: what works, what you skipped, what you could not test."><span>Say what you skipped</span></label></li>
-            </ul>
-            <label class="own" for="own">Your own rule</label>
-            <input id="own" type="text" maxlength="200" autocomplete="off" placeholder="No purple gradients">
-            <button class="btn take" type="button" data-copy="rules">Copy 7 rules</button>
-            <p class="hint">Save it as <b>CLAUDE.md</b> for Claude Code, or <b>AGENTS.md</b> for Codex and Cursor.</p>
-          </div>
-        </section>
-
-        <section class="prob">
-          <div class="txt">
-            <h3>It works.<br>It isn’t fun.</h3>
-            <p>This punch never gets stronger. Only the timing changes. Move the sliders, hit the bag, and keep the numbers that feel right.</p>
-            <p class="fix"><b>Hits that feel heavy</b> has the numbers for jumps, controls, camera and sound too.</p>
-          </div>
-          <div class="tool">
-            <button class="ring" id="ring" type="button" aria-label="Hit the bag"><canvas id="punch"></canvas><span>Tap to hit</span></button>
-            <div class="sets" role="group" aria-label="Start from">
-              <button type="button" data-set="0,0,0">No timing</button><button type="button" data-set="4,4,3">Light hit</button><button type="button" data-set="8,10,10">Heavy hit</button>
-            </div>
-            <div class="dial"><label for="wind">Wind up</label><output id="wind-o" for="wind"></output><input id="wind" type="range" min="0" max="16" value="8"></div>
-            <div class="dial"><label for="hold">Freeze on contact</label><output id="hold-o" for="hold"></output><input id="hold" type="range" min="0" max="20" value="10"></div>
-            <div class="dial"><label for="kick">Camera push</label><output id="kick-o" for="kick"></output><input id="kick" type="range" min="0" max="20" value="10"></div>
-            <button class="btn take" type="button" data-copy="feel">Copy these numbers</button>
-          </div>
-        </section>
-
-        <section class="proof" aria-labelledby="proof-h">
-          <h2 id="proof-h">Same game, about 17 hours apart.</h2>
-          <div class="ba">
-            <img src="img/v3.jpg" loading="lazy" alt="The latest version: detailed 3D fighters on a rainy rooftop">
-            <img class="old" src="img/v1.jpg" loading="lazy" alt="The first version: flat cartoon fighters in front of simple buildings">
-            <input type="range" min="0" max="100" value="50" aria-label="Compare the first and latest version">
-            <i aria-hidden="true"></i>
-          </div>
-          <p>Drag it. Left is my first version, right is where it ended up. The skills are what I wrote down on the way.</p>
-        </section>
-      </div>
+      <section aria-labelledby="proof-h">
+        <h2 id="proof-h">The same game, about 17 hours apart</h2>
+        <div class="pair">
+          <figure><img src="img/v1.jpg?v=5" width="1440" height="810" loading="lazy" alt="Flat cartoon fighters in front of simple buildings"><figcaption>First version</figcaption></figure>
+          <figure><img src="img/v3.jpg?v=5" width="1440" height="810" loading="lazy" alt="Detailed 3D fighters on a rainy rooftop"><figcaption>Latest version</figcaption></figure>
+        </div>
+      </section>
 
       <section class="end" aria-labelledby="end-h">
-        <h2 id="end-h">Take what I learned.</h2>
-        <p class="lead">Eight skills, free. Your agent loads them itself, then asks what you want to build.</p>
-        <button class="btn huge" type="button" data-get="bottom">Get the resource</button>
-        <ul id="kit"></ul>
+        <h2 id="end-h">Use the same skills</h2>
+        <p>I wrote down how I work as eight free skills. Your agent loads them, then asks what you want to build.</p>
+        <button class="btn" type="button" data-get="bottom">Get the resource</button>
       </section>
     </main>
-    <footer>
-      <span>Yogeshwar CM</span>
+    <footer class="wrap">
       <a href="https://x.com/yogeshwarcodes" target="_blank" rel="noopener">X</a>
       <a href="https://github.com/Yogeshwar-CM" target="_blank" rel="noopener">GitHub</a>
       <a href="https://linkedin.com/in/yogeshwar-cm" target="_blank" rel="noopener">LinkedIn</a>
@@ -221,21 +116,18 @@
   </div>
 
   <dialog id="get" aria-labelledby="get-h">
-    <header><i class="eyelet" aria-hidden="true"></i><h2 id="get-h">Paste this into Claude</h2><button id="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button></header>
-    <div class="in">
-      <pre id="prompt" tabindex="0"></pre>
-      <div class="acts">
-        <button class="btn big" id="copy" type="button">Copy the prompt</button>
-        <a class="btn line" id="repo" target="_blank" rel="noopener">See it on GitHub</a>
-      </div>
-      <p class="fine" id="how">It loads the skills, stars my repo from your account, then asks what you want to build. Don’t want the star? Delete step 2. Works in Claude Code, Codex, Cursor and other coding agents.</p>
+    <header><h2 id="get-h" tabindex="-1">Paste this into Claude</h2><button id="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button></header>
+    <pre id="prompt" tabindex="0"></pre>
+    <div class="acts">
+      <button class="btn" id="copy" type="button">Copy the prompt</button>
+      <a class="btn line" id="repo" target="_blank" rel="noopener">See it on GitHub</a>
     </div>
+    <p class="fine" id="how">Step 2 stars my repo from your account. Delete it if you don’t want that. Works in Claude Code, Codex and Cursor.</p>
   </dialog>
 
   <p class="toast" id="toast" role="status" aria-live="polite"></p>
-  <script src="stats.js?v=4"></script>
-  <script src="packs.js?v=4"></script>
-  <script src="app.js?v=4"></script>
-  <script src="home.js?v=4"></script>
+  <script src="stats.js?v=5"></script>
+  <script src="packs.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

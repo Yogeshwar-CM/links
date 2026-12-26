@@ -27,7 +27,6 @@
   $("#follow").href = pack.postUrl || profile;
   $("#card-title").textContent = pack.title;
   $("#list").replaceChildren(...pack.items.map((it) => { const r = el("li", "row"); r.append(el("span", "name", it.name), el("span", "kind", it.kind)); return r; }));
-  $("#kit").replaceChildren(...pack.items.map((it) => { const r = el("li"); r.append(el("b", "", it.name), el("p", "", it.line)); return r; }));
   $("#prompt").textContent = pack.prompt; $("#repo").href = pack.repo;
   if (asked && asked !== slug) toast("That pack doesn't exist, so here is the main one");
 
@@ -40,9 +39,8 @@
       root.classList.add("play");
     } else gate.hidden = true;
     root.classList.add("open"); $("#home").hidden = false;
-    $("meta[name=theme-color]").content = "#19c765"; $("#state").textContent = "Open";
+    $("#state").textContent = "Open";
     root.style.scrollBehavior = "auto"; scrollTo(0, 0); root.style.scrollBehavior = "";
-    dispatchEvent(new Event("home"));
   }
   function done() { $("#gate").hidden = true; root.classList.remove("play"); if (chain) chain.destroy(); chain = null; busy = false; }
   function unlock() {
@@ -53,9 +51,7 @@
     if (!chain) { openPage(true); focus(); setTimeout(done, 1500); return; }
     const c = $("#chain"); c.style.height = c.clientHeight + "px";
     chain.open({
-      snap: ({ x, y }) => {
-        const r = c.getBoundingClientRect(), f = $("#flood");
-        f.style.setProperty("--fx", r.left + x + "px"); f.style.setProperty("--fy", Math.min(innerHeight, Math.max(0, r.top + y)) + "px"); void f.offsetHeight;
+      snap: () => {
         openPage(true); focus();
       },
       gone: done,
@@ -102,7 +98,7 @@
   document.querySelectorAll("[data-get]").forEach((b) => b.addEventListener("click", () => {
     stat("get the resource, " + b.dataset.get);
     $("#copy").textContent = "Copy the prompt"; $("#get-h").textContent = "Paste this into Claude"; box.classList.remove("ok");
-    box.showModal(); root.classList.add("held"); $("#copy").focus();
+    box.showModal(); root.classList.add("held"); $("#get-h").focus();
   }));
   box.addEventListener("close", () => root.classList.remove("held"));
   $("#shut").addEventListener("click", () => box.close());
@@ -116,18 +112,16 @@
   });
   async function copy(text) {
     try { await navigator.clipboard.writeText(text); return true; } catch { /* older browsers */ }
-    const t = el("textarea"); t.value = text; t.style.cssText = "position:fixed;opacity:0"; (box.open ? box : document.body).append(t); t.select();
+    const t = el("textarea"); t.value = text; t.style.cssText = "position:fixed;opacity:0"; box.append(t); t.select();
     let ok = false; try { ok = document.execCommand("copy"); } catch { /* blocked */ }
     t.remove(); return ok;
   }
-
-  window.LINKS.copy = copy;
 
   // ---------- start ----------
   if (params.has("again")) { memory.set(false); params.delete("again"); history.replaceState(null, "", location.pathname + (params.size ? "?" + params : "")); }
   if (pack.locked === false || memory.get()) openPage(false);
   else {
-    const load = () => { const s = document.createElement("script"); s.src = "chain.js"; s.onload = hang; document.head.append(s); };
+    const load = () => { const s = document.createElement("script"); s.src = "chain.js?v=5"; s.onload = hang; document.head.append(s); };
     document.readyState === "complete" ? load() : addEventListener("load", load);
   }
 })();
