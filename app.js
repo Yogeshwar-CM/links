@@ -1,6 +1,7 @@
-/* Static page: no accounts, no tracking, nothing leaves the browser. */
+/* Static page: no accounts, no cookies. Visits and taps are counted anonymously in stats.js. */
 (() => {
   "use strict";
+  const stat = (name) => window.stat && window.stat("links: " + name);
   const $ = (s) => document.querySelector(s);
   const root = document.documentElement;
   const cfg = window.LINKS, handle = cfg.HANDLE;
@@ -53,7 +54,7 @@
       const row = el("li", "row"); row.style.setProperty("--i", i);
       const top = el("div", "top");
       const name = el(open ? "a" : "span", "name", it.name);
-      if (open) { name.href = it.url; name.target = "_blank"; name.rel = "noopener"; }
+      if (open) { name.href = it.url; name.target = "_blank"; name.rel = "noopener"; name.addEventListener("click", () => stat("open " + it.name)); }
       top.append(name, el("span", "kind", it.kind));
       const more = el("div", "more"), inner = el("div");
       if (open) {
@@ -61,7 +62,7 @@
         if (it.catch) inner.append(el("p", "catch", "The catch: " + it.catch.charAt(0).toLowerCase() + it.catch.slice(1)));
         if (it.prompt) {
           const b = el("button", "btn copy", "Copy the prompt"); b.type = "button";
-          b.addEventListener("click", async () => { toast(await copy(it.prompt) ? "Prompt copied" : "Your browser blocked copying. The prompt is on the linked page too."); });
+          b.addEventListener("click", async () => { stat("copy prompt " + it.name); toast(await copy(it.prompt) ? "Prompt copied" : "Your browser blocked copying. The prompt is on the linked page too."); });
           inner.append(b);
         }
       }
@@ -96,7 +97,7 @@
   }
   function unlock() {
     if (open || unlock.busy) return;
-    waiting = false;
+    waiting = false; stat("unlocked");
     const finish = () => { unlock.busy = false; $("#headline").focus({ preventScroll: true }); if (innerWidth <= 960) setTimeout(() => $("#card").scrollIntoView({ behavior: calm.matches ? "auto" : "smooth", block: "start" }), calm.matches ? 0 : 1500); };
     if (!chain || calm.matches) { $("#chain").classList.remove("in"); dropChain(); reveal(!calm.matches); finish(); return; }
     unlock.busy = true;
@@ -143,8 +144,9 @@
     if (id !== postId) { err.textContent = id ? "That's a different post. Open mine, tap Share, then Copy link." : "That isn't an X post link. Open my post, tap Share, then Copy link."; $("#post").focus(); return; }
     paint.posted = true; paint(); $("#follow").focus();
   });
-  $("#follow").addEventListener("click", () => { waiting = true; left = false; });
-  $("#already").addEventListener("click", unlock);
+  $("#follow").addEventListener("click", () => { waiting = true; left = false; stat("follow button"); });
+  $("#already").addEventListener("click", () => { stat("already follow button"); unlock(); });
+  $("#share").addEventListener("click", () => stat("share button"));
   document.addEventListener("visibilitychange", () => {
     if (!waiting) return;
     if (document.hidden) left = true; else if (left) setTimeout(unlock, 450);
