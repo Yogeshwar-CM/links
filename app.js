@@ -116,10 +116,12 @@
   });
   async function copy(text) {
     try { await navigator.clipboard.writeText(text); return true; } catch { /* older browsers */ }
-    const t = el("textarea"); t.value = text; t.style.cssText = "position:fixed;opacity:0"; box.append(t); t.select();
+    const t = el("textarea"); t.value = text; t.style.cssText = "position:fixed;opacity:0"; (box.open ? box : document.body).append(t); t.select();
     let ok = false; try { ok = document.execCommand("copy"); } catch { /* blocked */ }
     t.remove(); return ok;
   }
+
+  window.LINKS.copy = copy;
 
   // ---------- start ----------
   if (params.has("again")) { memory.set(false); params.delete("again"); history.replaceState(null, "", location.pathname + (params.size ? "?" + params : "")); }

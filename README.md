@@ -7,7 +7,7 @@ The page behind my X posts, [@yogeshwarcodes](https://x.com/yogeshwarcodes). Lik
 ## Change it
 
 - `packs.js`: the list on the locked card, the prompt people copy, the GitHub link and the X post (`postUrl`). While `postUrl` is empty, the button opens my profile.
-- `index.html`: the words on the page. `home.js`: the scroll scenes.
+- `index.html`: the words on the page. `home.js`: the four tools (better prompts, the done check, house rules, the timing sliders).
 - Add a second pack in `packs.js` and share it with `?pack=its-name`.
 - Open `?again` to put the chain back on and test it.
 
