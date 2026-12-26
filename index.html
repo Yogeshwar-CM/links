@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Free stuff for building games with AI, by @yogeshwarcodes</title>
+  <meta name="description" content="Free art, sound, animation, and the prompts to put them together. One follow drops the chain.">
+  <meta name="theme-color" content="#ff5a1f">
+  <link rel="canonical" href="https://yogeshwar-cm.github.io/links/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yogeshwar-cm.github.io/links/">
+  <meta property="og:site_name" content="@yogeshwarcodes">
+  <meta property="og:title" content="Free stuff for building games with AI">
+  <meta property="og:description" content="Free art, sound, animation, and the prompts to put them together. One follow drops the chain.">
+  <meta property="og:image" content="https://yogeshwar-cm.github.io/links/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A white card of links wrapped in a steel chain with a black padlock, on orange">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@yogeshwarcodes">
+  <meta name="twitter:creator" content="@yogeshwarcodes">
+  <meta name="twitter:title" content="Free stuff for building games with AI">
+  <meta name="twitter:description" content="Free art, sound, animation, and the prompts to put them together. One follow drops the chain.">
+  <meta name="twitter:image" content="https://yogeshwar-cm.github.io/links/assets/share.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/sofia-extra-condensed.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="flood" id="flood" aria-hidden="true"></div>
+
+  <main class="stage" id="stage">
+    <section class="say">
+      <a class="who" id="who" href="https://x.com/yogeshwarcodes" target="_blank" rel="noopener">@yogeshwarcodes</a>
+      <h1 id="headline" tabindex="-1"><span>10 links.</span> <span>One follow.</span></h1>
+      <p class="lead" id="lead"></p>
+
+      <div id="gate">
+        <form id="post-step" novalidate hidden>
+          <label for="post">First, paste the link to <a id="post-link" target="_blank" rel="noopener">my post</a></label>
+          <div class="paste"><input id="post" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="post-err"><button class="btn" type="submit">Next</button></div>
+          <p class="err" id="post-err" role="alert" hidden></p>
+        </form>
+        <div id="follow-step">
+          <div class="acts">
+            <a class="btn big" id="follow" target="_blank" rel="noopener">Follow on X</a>
+            <button class="btn line" id="already" type="button">I already follow</button>
+          </div>
+          <p class="fine">Follow, come back to this tab, and the chain drops. This page can't check, so it trusts you.</p>
+        </div>
+      </div>
+
+      <div id="after" hidden>
+        <div class="acts">
+          <a class="btn big" id="share" target="_blank" rel="noopener">Share it on X</a>
+          <button class="btn line" id="relock" type="button">Chain it back up</button>
+        </div>
+      </div>
+      <noscript><p class="lead">This page needs JavaScript to open the links.</p></noscript>
+    </section>
+
+    <section class="card" id="card" aria-labelledby="card-title">
+      <header><i class="eyelet" aria-hidden="true"></i><h2 id="card-title"></h2><b id="state">Locked</b></header>
+      <ul id="list"></ul>
+    </section>
+
+    <canvas id="chain" aria-hidden="true"></canvas>
+  </main>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+  <script src="packs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
