@@ -1,6 +1,6 @@
 # links
 
-The page behind my X posts, [@yogeshwarcodes](https://x.com/yogeshwarcodes). Like the post, follow, come back, and the chain drops. Behind it: who I am, my journey so far, and a prompt that loads [my skills](https://github.com/Yogeshwar-CM/skills) into your agent.
+The page behind my X posts, [@yogeshwarcodes](https://x.com/yogeshwarcodes). Like the post, follow, come back, and the chain drops. Behind it: who I am, some things I shipped, and a prompt that loads [my skills](https://github.com/Yogeshwar-CM/skills) into your agent.
 
 **Live:** https://yogeshwar-cm.github.io/links/
 
