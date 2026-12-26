@@ -74,7 +74,6 @@
 
   // ---------- events ----------
   $("#follow").addEventListener("click", () => { waiting = true; left = false; stat("like and follow button"); });
-  $("#already").addEventListener("click", () => { if (!open && !busy) stat("already did button"); unlock(); });
   document.addEventListener("visibilitychange", () => {
     if (!waiting) return;
     if (document.hidden) left = true; else if (left) setTimeout(unlock, 450);
